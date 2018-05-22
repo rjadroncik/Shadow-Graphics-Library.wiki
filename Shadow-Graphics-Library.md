@@ -1,1 +1,1 @@
-Welcome to the Shadow-Graphics-Library wiki!
+![](https://raw.githubusercontent.com/rjadroncik/Shadow-Graphics-Library/master/ShadowGraphicsLibrary.png)
