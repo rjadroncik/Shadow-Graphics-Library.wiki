@@ -1,5 +1,11 @@
 ## What is it?
-A software reimplementation of a subset of the OpenGL 1.2 API.
+A software reimplementation of a subset of the OpenGL 1.2 API. The early OpenGLs were based on a Fixed Function Pipeline which is replicated in this library. The library performs depth buffer based rendering and supports a some basic functionality:
+* 2D textures - Perspective correct texturing using barycentric coordinate interpolation. 
+* Bilinear filtering - Perfomed both for minification and magnification. No mip-mapping yet.
+* Smooth shading - Currently forced on as it keeps the code a bit simpler.
+* Vertex lighting - Calculates ambient diffuse and specular contribution from point light sources at individual vertices and interpolates between them on pixel level.
+* Vertex fog - Calculates fog contribution at individual vertices and interpolates between them on pixel level.
+* Frustum clipping - Triangles are clipped at view frustum edges and split into new triangles to avoid per-pixel calculations outside view rectangle.
 
 ## Why does it exist?
 To prove to myself I can read the OpenGL spec fully understand it and if need be, implement it. Project started in 2004 and has only occasionally been tinkered with since.
