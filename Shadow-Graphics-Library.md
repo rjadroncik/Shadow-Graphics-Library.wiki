@@ -6,8 +6,8 @@ To prove to myself I can read the OpenGL spec fully understand it and if need be
 
 ## Dependencies 
 For convenience I have started using some of my other libraries:
-* [SCFObjectExtensions](https://github.com/rjadroncik/Shadow-Common-Files/tree/master/Source/ObjectExtensions) - Used to work with texture memory.
-* [SCFMathematics](https://github.com/rjadroncik/Shadow-Common-Files/tree/master/Source/Mathematics) - Used for vector math.
+* [SCFObjectExtensions](https://github.com/rjadroncik/Shadow-Common-Files/tree/master/Source/ObjectExtensions) - Used to work with texture memory, though the library itself contains a lot more functionality.
+* [SCFMathematics](https://github.com/rjadroncik/Shadow-Common-Files/tree/master/Source/Mathematics) - Used for vector and 3D math.
 * [SCFImaging](https://github.com/rjadroncik/Shadow-Common-Files/tree/master/Source/Imaging) - Used to load images in the test app. 
 * [SCFTimer](https://github.com/rjadroncik/Shadow-Common-Files/tree/master/Source/Timer) - Used to work with high precision timers to simulate in-game passage of time. 
 
